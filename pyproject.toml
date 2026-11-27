@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simple-reminder-list"
+version = "5.0.0"
+description = "Live desktop reminder app (Tkinter + SQLite) with alarms, repeats, quick-add and calendar export. Standard library only."
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["reminders", "tkinter", "sqlite", "productivity", "hackathon"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Environment :: X11 Applications",
+    "Topic :: Office/Business :: Scheduling",
+]
+dependencies = []                      # zero third-party dependencies
+
+[project.gui-scripts]
+reminder-app = "reminder_app:main"
+
+[tool.setuptools]
+py-modules = ["reminder_app"]

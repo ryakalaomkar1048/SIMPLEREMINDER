@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+reminders.db
+reminders.json
+app_settings.json
+reminder_app.log
+import_errors.log
+*.corrupt-*
+build/
+dist/
+*.egg-info/
